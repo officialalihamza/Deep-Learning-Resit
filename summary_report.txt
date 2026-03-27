@@ -1,0 +1,58 @@
+
+====================================================
+HOTEL BOOKING CANCELLATION PREDICTION - SUMMARY
+====================================================
+Dataset: 36,275 records, 19 original features
+After engineering: 23 features
+
+TRAIN/VAL/TEST SPLIT:
+  Train:       26,208
+  Validation:  4,625
+  Test:        5,442
+
+CLASS DISTRIBUTION (original):
+  Not Canceled: 24,390 (67.2%)
+  Canceled:     11,885 (32.8%)
+
+MODELS TRAINED:
+  1. Baseline MLP
+  2. Deep MLP with BatchNorm
+  3. Wide & Deep Network
+  4. Deep MLP with LeakyReLU
+
+BEST MODEL: Deep MLP + BN
+  AUC:       0.9314
+  Accuracy:  0.8515
+  F1-Score:  0.7867
+  Precision: 0.7431
+  Recall:    0.8357
+
+TOP 5 IMPORTANT FEATURES:
+                        importance_drop
+lead_time                        0.1462
+no_of_special_requests           0.1325
+market_segment_type              0.0867
+avg_price_per_room               0.0674
+lead_time_bin                    0.0490
+
+OUTPUTS SAVED:
+  - outputs/descriptive_statistics.csv
+  - outputs/model_comparison.csv
+  - outputs/feature_importance.csv
+  - outputs/best_model.h5
+  - outputs/best_model.keras
+  - outputs/best_model_info.pkl
+  - outputs/label_encoders.pkl
+  - outputs/scaler.pkl
+  - outputs/all_results.json
+  - outputs/figure1_eda_categorical.png
+  - outputs/figure2_numerical_distributions.png
+  - outputs/figure3_boxplots.png
+  - outputs/figure4_correlation_heatmap.png
+  - outputs/figure5_scatter_plots.png
+  - outputs/figure6_training_history.png
+  - outputs/figure7_confusion_matrices.png
+  - outputs/figure8_roc_curves.png
+  - outputs/figure9_model_comparison.png
+  - outputs/figure10_feature_importance.png
+====================================================
